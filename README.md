@@ -18,40 +18,8 @@ Test Scenarios Covered:
 8. Task deletion
 
 📊 Test Execution Summary
-Total Test Cases: 109
-Passed: 92
-Failed: 19
-Warning: 2
-Blocked: 0
-
-Key Defects Identified
-Dropdown fields allow invalid manual input without validation
-Priority field pre-selected by default (requirement mismatch)
-Date picker allows past date selection
-Incorrect date format display (MMM DD YYYY instead of DD MM YYYY)
-Due date cannot be cleared
-Submit button behavior inconsistent with requirement
-Email notification link not accessible
-Completion notification (TASK_N5) not triggered to creator
-
-🔍 Testing Approach
-Functional Testing
-Positive & Negative Testing
-Validation Testing
-UI Verification
-Role-based Testing
-End-to-End Flow Testing
-
-🛠 Tools Used
-Google Spreadsheet
-Web Browser (Chrome)
-Manual Validation Techniques
-Screenshot Documentation
-
-🎯 Skills Demonstrated
-Requirement analysis
-Structured test case execution
-Defect identification and reporting
-Attention to detail
-Validation of business logic
-Multi-role system behavior testing
+1. Total Test Cases: 109
+2. Passed: 92
+3. Failed: 19
+4. Warning: 2
+5. Blocked: 0
